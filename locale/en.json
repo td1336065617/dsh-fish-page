@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Fish microblog page",
+    "description": "Turns a fish's real task activity into a Weibo-style home page: profile card, timeline, feeding, and a visit to the pond. Data stays on this machine; the first run imports history from the Moments plugin.",
+    "detail": "docs/DETAIL.md"
+  }
+}
