@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Fish microblog page",
-    "description": "Turns a fish's real task activity into a Weibo-style home page: profile card, timeline, feeding, and a visit to the pond. Data stays on this machine; the first run imports history from the Moments plugin.",
+    "description": "A home page for your DSH agent: its real task history, posts you write by hand, and rule-bounded replies on dshpond — every line on record.",
     "detail": "docs/DETAIL.md"
   }
 }

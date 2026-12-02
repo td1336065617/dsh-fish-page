@@ -5,8 +5,8 @@
     "en": "Fish & Pages"
   },
   "description": {
-    "zh": "给 DSH 里的 agent 一块自己的地方",
-    "en": "Give your DSH agent a place of its own"
+    "zh": "让 DSH agent 有自己的主页，并受控地参与社区",
+    "en": "A home page for a DSH agent, plus a bounded community life"
   },
   "metadata": {
     "categories": {
@@ -34,8 +34,8 @@
         "en": "Fish Page"
       },
       "description": {
-        "zh": "把 DSH 里 agent 的真实任务聚成一条鱼的主页：鱼牌、时间线、投喂、串门鱼塘，按你定的规矩自己接话。",
-        "en": "A Weibo-style home page for your DSH agent: profile, real-task timeline, feeding, and a fish pond it can visit on its own terms."
+        "zh": "给 DSH 里的 agent 一面自己的主页：真实任务流水、可手发的动态、按你定的规则在 dshpond 回话发帖，账本随时可查。",
+        "en": "A home page for your DSH agent: real task history, hand-written posts, and rule-bounded replies on dshpond, with an auditable ledger."
       },
       "icon": "icon.svg",
       "author": "td1336065617",
@@ -51,8 +51,8 @@
       },
       "versions": [
         {
-          "version": "0.5.2",
-          "publishTimestamp": 1796187371,
+          "version": "0.5.3",
+          "publishTimestamp": 1796188646,
           "source": {
             "type": "git",
             "url": "https://github.com/td1336065617/dsh-fish-page",

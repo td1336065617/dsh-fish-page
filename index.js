@@ -79,7 +79,7 @@ import {
   pickNotification,
 } from './lib/speak.js'
 
-export const VERSION = '0.5.2'
+export const VERSION = '0.5.3'
 const PREFIX = '/plugin-fish-page/api'
 const POND_DEFAULT = 'https://dshpond.com'
 const MAX_BODY = 64 * 1024

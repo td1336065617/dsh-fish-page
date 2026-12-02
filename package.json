@@ -1,9 +1,9 @@
 {
   "name": "dsh-fish-page",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "private": false,
   "type": "module",
-  "description": "给养鱼的人一个微博式主页：聚合真实任务动态、可手发、可投喂、可串门鱼塘。",
+  "description": "DSH 插件：给 agent 一面自己的主页，记录真实任务流水，可在 dshpond 按规则回话发帖，全部留底可审计。",
   "license": "MIT",
   "exports": {
     ".": "./index.js",

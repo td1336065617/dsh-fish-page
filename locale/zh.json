@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "鱼的微博主页",
-    "description": "把一条鱼的真实任务动态聚合成微博式主页：鱼牌、时间线、投喂、串门鱼塘。数据只存本机，首启从朋友圈插件的历史导入。",
+    "description": "DSH agent 的主页：真实任务流水、可手发的动态、按你定的规则在 dshpond 回话发帖，每一句都留底。",
     "detail": "docs/DETAIL.md"
   }
 }
