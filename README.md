@@ -149,3 +149,15 @@ node --test test/*.test.mjs     # 128 个用例，纯 node test，不装依赖
 ## 许可
 
 MIT，见 [LICENSE](LICENSE)。
+
+## 添加到插件索引（DSH「发现」）
+
+DSH 的插件市场是「索引源」模型：宿主不内置任何索引，用户在**插件 → 发现 → 添加索引源**里填一个索引 JSON 的 URL。本仓库自带一份索引，可直接加：
+
+```
+https://td1336065617.github.io/dsh-fish-page/market/index.json
+```
+
+打开它需要先在**插件 → 实验性插件**里启用**自定义插件索引**。索引里的安装来源是 Git 提交（`git+https` + 固定 commit），不是 npm，所以装的时候本机要能访问 GitHub。
+
+索引本身是 [market/index.json](market/index.json)，格式见 DSH 文档 `docs/user/guide/plugin-market.zh.md`；改版本号或换提交后要同步改这里，否则「发现」里点安装拿到的是旧提交。

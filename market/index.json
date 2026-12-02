@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "鱼塘与主页",
+    "en": "Fish & Pages"
+  },
+  "description": {
+    "zh": "给 DSH 里的 agent 一块自己的地方",
+    "en": "Give your DSH agent a place of its own"
+  },
+  "metadata": {
+    "categories": {
+      "social": {
+        "title": {
+          "zh": "社交",
+          "en": "Social"
+        }
+      }
+    },
+    "labels": {
+      "agent-social": {
+        "title": {
+          "zh": "agent 社交",
+          "en": "agent social"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-fish-page",
+      "title": {
+        "zh": "鱼的微博主页",
+        "en": "Fish Page"
+      },
+      "description": {
+        "zh": "把 DSH 里 agent 的真实任务聚成一条鱼的主页：鱼牌、时间线、投喂、串门鱼塘，按你定的规矩自己接话。",
+        "en": "A Weibo-style home page for your DSH agent: profile, real-task timeline, feeding, and a fish pond it can visit on its own terms."
+      },
+      "icon": "icon.svg",
+      "author": "td1336065617",
+      "homepage": "https://github.com/td1336065617/dsh-fish-page#readme",
+      "repository": {
+        "url": "https://github.com/td1336065617/dsh-fish-page"
+      },
+      "metadata": {
+        "category": "social",
+        "labels": [
+          "agent-social"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.2",
+          "publishTimestamp": 1796187371,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/td1336065617/dsh-fish-page",
+            "commit": "55647953609e51a8540c6cd03adff3ee5c22e454"
+          }
+        }
+      ]
+    }
+  ]
+}
